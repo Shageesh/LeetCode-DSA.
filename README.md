@@ -14,6 +14,7 @@ My daily LeetCode problem-solving journey using Python
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shageesh/LeetCode-DSA./tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0875-koko-eating-bananas](https://github.com/Shageesh/LeetCode-DSA./tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Shageesh/LeetCode-DSA./tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1870-minimum-speed-to-arrive-on-time](https://github.com/Shageesh/LeetCode-DSA./tree/master/1870-minimum-speed-to-arrive-on-time) |
 ## Interactive
 |  |
 | ------- |
@@ -28,6 +29,7 @@ My daily LeetCode problem-solving journey using Python
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shageesh/LeetCode-DSA./tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0875-koko-eating-bananas](https://github.com/Shageesh/LeetCode-DSA./tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Shageesh/LeetCode-DSA./tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1870-minimum-speed-to-arrive-on-time](https://github.com/Shageesh/LeetCode-DSA./tree/master/1870-minimum-speed-to-arrive-on-time) |
 ## Matrix
 |  |
 | ------- |
