@@ -11,6 +11,7 @@ My daily LeetCode problem-solving journey using Python
 | [0278-first-bad-version](https://github.com/Shageesh/LeetCode-DSA./tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Shageesh/LeetCode-DSA./tree/master/0374-guess-number-higher-or-lower) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shageesh/LeetCode-DSA./tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0875-koko-eating-bananas](https://github.com/Shageesh/LeetCode-DSA./tree/master/0875-koko-eating-bananas) |
 ## Interactive
 |  |
 | ------- |
@@ -22,6 +23,7 @@ My daily LeetCode problem-solving journey using Python
 | [0035-search-insert-position](https://github.com/Shageesh/LeetCode-DSA./tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/Shageesh/LeetCode-DSA./tree/master/0074-search-a-2d-matrix) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shageesh/LeetCode-DSA./tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0875-koko-eating-bananas](https://github.com/Shageesh/LeetCode-DSA./tree/master/0875-koko-eating-bananas) |
 ## Matrix
 |  |
 | ------- |
