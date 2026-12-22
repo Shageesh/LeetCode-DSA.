@@ -16,6 +16,7 @@ My daily LeetCode problem-solving journey using Python
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shageesh/LeetCode-DSA./tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0875-koko-eating-bananas](https://github.com/Shageesh/LeetCode-DSA./tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Shageesh/LeetCode-DSA./tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1095-find-in-mountain-array](https://github.com/Shageesh/LeetCode-DSA./tree/master/1095-find-in-mountain-array) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Shageesh/LeetCode-DSA./tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Shageesh/LeetCode-DSA./tree/master/1552-magnetic-force-between-two-balls) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Shageesh/LeetCode-DSA./tree/master/1870-minimum-speed-to-arrive-on-time) |
@@ -25,6 +26,7 @@ My daily LeetCode problem-solving journey using Python
 | ------- |
 | [0278-first-bad-version](https://github.com/Shageesh/LeetCode-DSA./tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Shageesh/LeetCode-DSA./tree/master/0374-guess-number-higher-or-lower) |
+| [1095-find-in-mountain-array](https://github.com/Shageesh/LeetCode-DSA./tree/master/1095-find-in-mountain-array) |
 ## Array
 |  |
 | ------- |
@@ -36,6 +38,7 @@ My daily LeetCode problem-solving journey using Python
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shageesh/LeetCode-DSA./tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0875-koko-eating-bananas](https://github.com/Shageesh/LeetCode-DSA./tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Shageesh/LeetCode-DSA./tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1095-find-in-mountain-array](https://github.com/Shageesh/LeetCode-DSA./tree/master/1095-find-in-mountain-array) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Shageesh/LeetCode-DSA./tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Shageesh/LeetCode-DSA./tree/master/1552-magnetic-force-between-two-balls) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Shageesh/LeetCode-DSA./tree/master/1870-minimum-speed-to-arrive-on-time) |
@@ -70,4 +73,8 @@ My daily LeetCode problem-solving journey using Python
 |  |
 | ------- |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/Shageesh/LeetCode-DSA./tree/master/0719-find-k-th-smallest-pair-distance) |
+## Ternary Search
+|  |
+| ------- |
+| [1095-find-in-mountain-array](https://github.com/Shageesh/LeetCode-DSA./tree/master/1095-find-in-mountain-array) |
 <!---LeetCode Topics End-->
