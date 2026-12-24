@@ -94,4 +94,12 @@ My daily LeetCode problem-solving journey using Python
 |  |
 | ------- |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Shageesh/LeetCode-DSA./tree/master/2024-maximize-the-confusion-of-an-exam) |
+## Stack
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/Shageesh/LeetCode-DSA./tree/master/0155-min-stack) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/Shageesh/LeetCode-DSA./tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
