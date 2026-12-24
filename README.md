@@ -44,6 +44,7 @@ My daily LeetCode problem-solving journey using Python
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shageesh/LeetCode-DSA./tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shageesh/LeetCode-DSA./tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Shageesh/LeetCode-DSA./tree/master/0875-koko-eating-bananas) |
+| [0946-validate-stack-sequences](https://github.com/Shageesh/LeetCode-DSA./tree/master/0946-validate-stack-sequences) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Shageesh/LeetCode-DSA./tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1095-find-in-mountain-array](https://github.com/Shageesh/LeetCode-DSA./tree/master/1095-find-in-mountain-array) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Shageesh/LeetCode-DSA./tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -100,6 +101,7 @@ My daily LeetCode problem-solving journey using Python
 | ------- |
 | [0155-min-stack](https://github.com/Shageesh/LeetCode-DSA./tree/master/0155-min-stack) |
 | [0682-baseball-game](https://github.com/Shageesh/LeetCode-DSA./tree/master/0682-baseball-game) |
+| [0946-validate-stack-sequences](https://github.com/Shageesh/LeetCode-DSA./tree/master/0946-validate-stack-sequences) |
 ## Design
 |  |
 | ------- |
@@ -108,4 +110,5 @@ My daily LeetCode problem-solving journey using Python
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Shageesh/LeetCode-DSA./tree/master/0682-baseball-game) |
+| [0946-validate-stack-sequences](https://github.com/Shageesh/LeetCode-DSA./tree/master/0946-validate-stack-sequences) |
 <!---LeetCode Topics End-->
