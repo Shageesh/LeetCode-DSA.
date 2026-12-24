@@ -38,6 +38,7 @@ My daily LeetCode problem-solving journey using Python
 | [0074-search-a-2d-matrix](https://github.com/Shageesh/LeetCode-DSA./tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0240-search-a-2d-matrix-ii) |
 | [0410-split-array-largest-sum](https://github.com/Shageesh/LeetCode-DSA./tree/master/0410-split-array-largest-sum) |
+| [0503-next-greater-element-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Shageesh/LeetCode-DSA./tree/master/0540-single-element-in-a-sorted-array) |
 | [0682-baseball-game](https://github.com/Shageesh/LeetCode-DSA./tree/master/0682-baseball-game) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/Shageesh/LeetCode-DSA./tree/master/0719-find-k-th-smallest-pair-distance) |
@@ -100,6 +101,7 @@ My daily LeetCode problem-solving journey using Python
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Shageesh/LeetCode-DSA./tree/master/0155-min-stack) |
+| [0503-next-greater-element-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/Shageesh/LeetCode-DSA./tree/master/0682-baseball-game) |
 | [0946-validate-stack-sequences](https://github.com/Shageesh/LeetCode-DSA./tree/master/0946-validate-stack-sequences) |
 ## Design
@@ -111,4 +113,8 @@ My daily LeetCode problem-solving journey using Python
 | ------- |
 | [0682-baseball-game](https://github.com/Shageesh/LeetCode-DSA./tree/master/0682-baseball-game) |
 | [0946-validate-stack-sequences](https://github.com/Shageesh/LeetCode-DSA./tree/master/0946-validate-stack-sequences) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0503-next-greater-element-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
