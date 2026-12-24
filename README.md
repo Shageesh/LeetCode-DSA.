@@ -23,6 +23,7 @@ My daily LeetCode problem-solving journey using Python
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Shageesh/LeetCode-DSA./tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Shageesh/LeetCode-DSA./tree/master/1552-magnetic-force-between-two-balls) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Shageesh/LeetCode-DSA./tree/master/1870-minimum-speed-to-arrive-on-time) |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Shageesh/LeetCode-DSA./tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Shageesh/LeetCode-DSA./tree/master/2187-minimum-time-to-complete-trips) |
 ## Interactive
 |  |
@@ -66,6 +67,7 @@ My daily LeetCode problem-solving journey using Python
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/Shageesh/LeetCode-DSA./tree/master/0410-split-array-largest-sum) |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Shageesh/LeetCode-DSA./tree/master/2024-maximize-the-confusion-of-an-exam) |
 ## Sorting
 |  |
 | ------- |
@@ -84,4 +86,12 @@ My daily LeetCode problem-solving journey using Python
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shageesh/LeetCode-DSA./tree/master/0852-peak-index-in-a-mountain-array) |
 | [1095-find-in-mountain-array](https://github.com/Shageesh/LeetCode-DSA./tree/master/1095-find-in-mountain-array) |
+## String
+|  |
+| ------- |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Shageesh/LeetCode-DSA./tree/master/2024-maximize-the-confusion-of-an-exam) |
+## Sliding Window
+|  |
+| ------- |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Shageesh/LeetCode-DSA./tree/master/2024-maximize-the-confusion-of-an-exam) |
 <!---LeetCode Topics End-->
