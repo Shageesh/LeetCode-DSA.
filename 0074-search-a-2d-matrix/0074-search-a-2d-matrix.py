@@ -1,20 +1,19 @@
 class Solution:
     def searchMatrix(self, matrix: List[List[int]], target: int) -> bool:
 
-        row,c=len(matrix),len(matrix[0])
+        row,col=len(matrix),len(matrix[0])
 
-        l,r=0,(row*c)-1
+        l,e=0,(row*col)-1
 
-        while l<=r:
-            mid=(l+r)//2
+        while l<=e:
+            mid=(l+e)//2
+            r = mid //col
+            c = mid % col
 
-            rr=mid//c
-            cc=mid%c
-
-            if matrix[rr][cc]==target:
+            if matrix[r][c]==target:
                 return True
-            elif matrix[rr][cc]>target:
-                r=mid-1
+            elif matrix[r][c]>target:
+                e=mid-1
             else:
                 l=mid+1
         return False
