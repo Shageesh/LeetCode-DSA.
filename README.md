@@ -83,6 +83,7 @@ My daily LeetCode problem-solving journey using Python
 ## Two Pointers
 |  |
 | ------- |
+| [0556-next-greater-element-iii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0556-next-greater-element-iii) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/Shageesh/LeetCode-DSA./tree/master/0719-find-k-th-smallest-pair-distance) |
 ## Ternary Search
 |  |
@@ -92,6 +93,7 @@ My daily LeetCode problem-solving journey using Python
 ## String
 |  |
 | ------- |
+| [0556-next-greater-element-iii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0556-next-greater-element-iii) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Shageesh/LeetCode-DSA./tree/master/2024-maximize-the-confusion-of-an-exam) |
 ## Sliding Window
 |  |
@@ -117,4 +119,8 @@ My daily LeetCode problem-solving journey using Python
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0503-next-greater-element-ii) |
+## Math
+|  |
+| ------- |
+| [0556-next-greater-element-iii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0556-next-greater-element-iii) |
 <!---LeetCode Topics End-->
