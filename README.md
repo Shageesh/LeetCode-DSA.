@@ -48,6 +48,7 @@ My daily LeetCode problem-solving journey using Python
 | [0875-koko-eating-bananas](https://github.com/Shageesh/LeetCode-DSA./tree/master/0875-koko-eating-bananas) |
 | [0946-validate-stack-sequences](https://github.com/Shageesh/LeetCode-DSA./tree/master/0946-validate-stack-sequences) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Shageesh/LeetCode-DSA./tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
 | [1095-find-in-mountain-array](https://github.com/Shageesh/LeetCode-DSA./tree/master/1095-find-in-mountain-array) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Shageesh/LeetCode-DSA./tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Shageesh/LeetCode-DSA./tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -108,6 +109,7 @@ My daily LeetCode problem-solving journey using Python
 | [0682-baseball-game](https://github.com/Shageesh/LeetCode-DSA./tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Shageesh/LeetCode-DSA./tree/master/0739-daily-temperatures) |
 | [0946-validate-stack-sequences](https://github.com/Shageesh/LeetCode-DSA./tree/master/0946-validate-stack-sequences) |
+| [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
 ## Design
 |  |
 | ------- |
@@ -122,8 +124,13 @@ My daily LeetCode problem-solving journey using Python
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Shageesh/LeetCode-DSA./tree/master/0739-daily-temperatures) |
+| [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
 ## Math
 |  |
 | ------- |
 | [0556-next-greater-element-iii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0556-next-greater-element-iii) |
+## Linked List
+|  |
+| ------- |
+| [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
 <!---LeetCode Topics End-->
