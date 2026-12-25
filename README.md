@@ -51,6 +51,7 @@ My daily LeetCode problem-solving journey using Python
 | [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
 | [1095-find-in-mountain-array](https://github.com/Shageesh/LeetCode-DSA./tree/master/1095-find-in-mountain-array) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Shageesh/LeetCode-DSA./tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shageesh/LeetCode-DSA./tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Shageesh/LeetCode-DSA./tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Shageesh/LeetCode-DSA./tree/master/1552-magnetic-force-between-two-balls) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Shageesh/LeetCode-DSA./tree/master/1870-minimum-speed-to-arrive-on-time) |
@@ -110,6 +111,7 @@ My daily LeetCode problem-solving journey using Python
 | [0739-daily-temperatures](https://github.com/Shageesh/LeetCode-DSA./tree/master/0739-daily-temperatures) |
 | [0946-validate-stack-sequences](https://github.com/Shageesh/LeetCode-DSA./tree/master/0946-validate-stack-sequences) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shageesh/LeetCode-DSA./tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Design
 |  |
 | ------- |
@@ -125,6 +127,7 @@ My daily LeetCode problem-solving journey using Python
 | [0503-next-greater-element-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Shageesh/LeetCode-DSA./tree/master/0739-daily-temperatures) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shageesh/LeetCode-DSA./tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Math
 |  |
 | ------- |
