@@ -55,6 +55,7 @@ My daily LeetCode problem-solving journey using Python
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Shageesh/LeetCode-DSA./tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Shageesh/LeetCode-DSA./tree/master/1552-magnetic-force-between-two-balls) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Shageesh/LeetCode-DSA./tree/master/1870-minimum-speed-to-arrive-on-time) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/Shageesh/LeetCode-DSA./tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Shageesh/LeetCode-DSA./tree/master/2187-minimum-time-to-complete-trips) |
 ## Matrix
 |  |
@@ -112,6 +113,7 @@ My daily LeetCode problem-solving journey using Python
 | [0946-validate-stack-sequences](https://github.com/Shageesh/LeetCode-DSA./tree/master/0946-validate-stack-sequences) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shageesh/LeetCode-DSA./tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/Shageesh/LeetCode-DSA./tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Design
 |  |
 | ------- |
@@ -128,6 +130,7 @@ My daily LeetCode problem-solving journey using Python
 | [0739-daily-temperatures](https://github.com/Shageesh/LeetCode-DSA./tree/master/0739-daily-temperatures) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shageesh/LeetCode-DSA./tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/Shageesh/LeetCode-DSA./tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Math
 |  |
 | ------- |
