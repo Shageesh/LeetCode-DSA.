@@ -36,6 +36,7 @@ My daily LeetCode problem-solving journey using Python
 | ------- |
 | [0035-search-insert-position](https://github.com/Shageesh/LeetCode-DSA./tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/Shageesh/LeetCode-DSA./tree/master/0074-search-a-2d-matrix) |
+| [0085-maximal-rectangle](https://github.com/Shageesh/LeetCode-DSA./tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0240-search-a-2d-matrix-ii) |
 | [0410-split-array-largest-sum](https://github.com/Shageesh/LeetCode-DSA./tree/master/0410-split-array-largest-sum) |
 | [0503-next-greater-element-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0503-next-greater-element-ii) |
@@ -62,10 +63,12 @@ My daily LeetCode problem-solving journey using Python
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Shageesh/LeetCode-DSA./tree/master/0074-search-a-2d-matrix) |
+| [0085-maximal-rectangle](https://github.com/Shageesh/LeetCode-DSA./tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0240-search-a-2d-matrix-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/Shageesh/LeetCode-DSA./tree/master/0085-maximal-rectangle) |
 | [0410-split-array-largest-sum](https://github.com/Shageesh/LeetCode-DSA./tree/master/0410-split-array-largest-sum) |
 ## Greedy
 |  |
@@ -108,6 +111,7 @@ My daily LeetCode problem-solving journey using Python
 ## Stack
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/Shageesh/LeetCode-DSA./tree/master/0085-maximal-rectangle) |
 | [0155-min-stack](https://github.com/Shageesh/LeetCode-DSA./tree/master/0155-min-stack) |
 | [0503-next-greater-element-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/Shageesh/LeetCode-DSA./tree/master/0682-baseball-game) |
@@ -129,6 +133,7 @@ My daily LeetCode problem-solving journey using Python
 ## Monotonic Stack
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/Shageesh/LeetCode-DSA./tree/master/0085-maximal-rectangle) |
 | [0503-next-greater-element-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Shageesh/LeetCode-DSA./tree/master/0739-daily-temperatures) |
 | [0962-maximum-width-ramp](https://github.com/Shageesh/LeetCode-DSA./tree/master/0962-maximum-width-ramp) |
