@@ -105,6 +105,7 @@ My daily LeetCode problem-solving journey using Python
 | [0224-basic-calculator](https://github.com/Shageesh/LeetCode-DSA./tree/master/0224-basic-calculator) |
 | [0394-decode-string](https://github.com/Shageesh/LeetCode-DSA./tree/master/0394-decode-string) |
 | [0556-next-greater-element-iii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0556-next-greater-element-iii) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shageesh/LeetCode-DSA./tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Shageesh/LeetCode-DSA./tree/master/2024-maximize-the-confusion-of-an-exam) |
 ## Sliding Window
 |  |
@@ -123,6 +124,7 @@ My daily LeetCode problem-solving journey using Python
 | [0946-validate-stack-sequences](https://github.com/Shageesh/LeetCode-DSA./tree/master/0946-validate-stack-sequences) |
 | [0962-maximum-width-ramp](https://github.com/Shageesh/LeetCode-DSA./tree/master/0962-maximum-width-ramp) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shageesh/LeetCode-DSA./tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shageesh/LeetCode-DSA./tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Shageesh/LeetCode-DSA./tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Design
