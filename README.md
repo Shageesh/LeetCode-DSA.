@@ -114,6 +114,7 @@ My daily LeetCode problem-solving journey using Python
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1544-make-the-string-great](https://github.com/Shageesh/LeetCode-DSA./tree/master/1544-make-the-string-great) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Shageesh/LeetCode-DSA./tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/Shageesh/LeetCode-DSA./tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Sliding Window
 |  |
 | ------- |
@@ -139,6 +140,7 @@ My daily LeetCode problem-solving journey using Python
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shageesh/LeetCode-DSA./tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1544-make-the-string-great](https://github.com/Shageesh/LeetCode-DSA./tree/master/1544-make-the-string-great) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Shageesh/LeetCode-DSA./tree/master/1944-number-of-visible-people-in-a-queue) |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/Shageesh/LeetCode-DSA./tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Design
 |  |
 | ------- |
@@ -149,6 +151,7 @@ My daily LeetCode problem-solving journey using Python
 | [0682-baseball-game](https://github.com/Shageesh/LeetCode-DSA./tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Shageesh/LeetCode-DSA./tree/master/0735-asteroid-collision) |
 | [0946-validate-stack-sequences](https://github.com/Shageesh/LeetCode-DSA./tree/master/0946-validate-stack-sequences) |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/Shageesh/LeetCode-DSA./tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Monotonic Stack
 |  |
 | ------- |
