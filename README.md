@@ -74,6 +74,7 @@ My daily LeetCode problem-solving journey using Python
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Shageesh/LeetCode-DSA./tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/Shageesh/LeetCode-DSA./tree/master/0410-split-array-largest-sum) |
 ## Prefix Sum
 |  |
@@ -105,6 +106,7 @@ My daily LeetCode problem-solving journey using Python
 | ------- |
 | [0224-basic-calculator](https://github.com/Shageesh/LeetCode-DSA./tree/master/0224-basic-calculator) |
 | [0394-decode-string](https://github.com/Shageesh/LeetCode-DSA./tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/Shageesh/LeetCode-DSA./tree/master/0402-remove-k-digits) |
 | [0556-next-greater-element-iii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0556-next-greater-element-iii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shageesh/LeetCode-DSA./tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
@@ -121,6 +123,7 @@ My daily LeetCode problem-solving journey using Python
 | [0155-min-stack](https://github.com/Shageesh/LeetCode-DSA./tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/Shageesh/LeetCode-DSA./tree/master/0224-basic-calculator) |
 | [0394-decode-string](https://github.com/Shageesh/LeetCode-DSA./tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/Shageesh/LeetCode-DSA./tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/Shageesh/LeetCode-DSA./tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Shageesh/LeetCode-DSA./tree/master/0735-asteroid-collision) |
@@ -147,6 +150,7 @@ My daily LeetCode problem-solving journey using Python
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/Shageesh/LeetCode-DSA./tree/master/0085-maximal-rectangle) |
+| [0402-remove-k-digits](https://github.com/Shageesh/LeetCode-DSA./tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Shageesh/LeetCode-DSA./tree/master/0739-daily-temperatures) |
 | [0962-maximum-width-ramp](https://github.com/Shageesh/LeetCode-DSA./tree/master/0962-maximum-width-ramp) |
