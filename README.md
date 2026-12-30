@@ -110,6 +110,7 @@ My daily LeetCode problem-solving journey using Python
 | [0394-decode-string](https://github.com/Shageesh/LeetCode-DSA./tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Shageesh/LeetCode-DSA./tree/master/0402-remove-k-digits) |
 | [0556-next-greater-element-iii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0556-next-greater-element-iii) |
+| [0856-score-of-parentheses](https://github.com/Shageesh/LeetCode-DSA./tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shageesh/LeetCode-DSA./tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1544-make-the-string-great](https://github.com/Shageesh/LeetCode-DSA./tree/master/1544-make-the-string-great) |
@@ -132,6 +133,7 @@ My daily LeetCode problem-solving journey using Python
 | [0682-baseball-game](https://github.com/Shageesh/LeetCode-DSA./tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Shageesh/LeetCode-DSA./tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Shageesh/LeetCode-DSA./tree/master/0739-daily-temperatures) |
+| [0856-score-of-parentheses](https://github.com/Shageesh/LeetCode-DSA./tree/master/0856-score-of-parentheses) |
 | [0946-validate-stack-sequences](https://github.com/Shageesh/LeetCode-DSA./tree/master/0946-validate-stack-sequences) |
 | [0962-maximum-width-ramp](https://github.com/Shageesh/LeetCode-DSA./tree/master/0962-maximum-width-ramp) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
@@ -178,4 +180,8 @@ My daily LeetCode problem-solving journey using Python
 | ------- |
 | [0224-basic-calculator](https://github.com/Shageesh/LeetCode-DSA./tree/master/0224-basic-calculator) |
 | [0394-decode-string](https://github.com/Shageesh/LeetCode-DSA./tree/master/0394-decode-string) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0856-score-of-parentheses](https://github.com/Shageesh/LeetCode-DSA./tree/master/0856-score-of-parentheses) |
 <!---LeetCode Topics End-->
