@@ -105,6 +105,7 @@ My daily LeetCode problem-solving journey using Python
 ## String
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/Shageesh/LeetCode-DSA./tree/master/0071-simplify-path) |
 | [0224-basic-calculator](https://github.com/Shageesh/LeetCode-DSA./tree/master/0224-basic-calculator) |
 | [0316-remove-duplicate-letters](https://github.com/Shageesh/LeetCode-DSA./tree/master/0316-remove-duplicate-letters) |
 | [0394-decode-string](https://github.com/Shageesh/LeetCode-DSA./tree/master/0394-decode-string) |
@@ -124,6 +125,7 @@ My daily LeetCode problem-solving journey using Python
 ## Stack
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/Shageesh/LeetCode-DSA./tree/master/0071-simplify-path) |
 | [0085-maximal-rectangle](https://github.com/Shageesh/LeetCode-DSA./tree/master/0085-maximal-rectangle) |
 | [0155-min-stack](https://github.com/Shageesh/LeetCode-DSA./tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/Shageesh/LeetCode-DSA./tree/master/0224-basic-calculator) |
