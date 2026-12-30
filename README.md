@@ -53,6 +53,7 @@ My daily LeetCode problem-solving journey using Python
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Shageesh/LeetCode-DSA./tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
 | [1095-find-in-mountain-array](https://github.com/Shageesh/LeetCode-DSA./tree/master/1095-find-in-mountain-array) |
+| [1124-longest-well-performing-interval](https://github.com/Shageesh/LeetCode-DSA./tree/master/1124-longest-well-performing-interval) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Shageesh/LeetCode-DSA./tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shageesh/LeetCode-DSA./tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Shageesh/LeetCode-DSA./tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -81,6 +82,7 @@ My daily LeetCode problem-solving journey using Python
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/Shageesh/LeetCode-DSA./tree/master/0410-split-array-largest-sum) |
+| [1124-longest-well-performing-interval](https://github.com/Shageesh/LeetCode-DSA./tree/master/1124-longest-well-performing-interval) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Shageesh/LeetCode-DSA./tree/master/2024-maximize-the-confusion-of-an-exam) |
 ## Sorting
 |  |
@@ -141,6 +143,7 @@ My daily LeetCode problem-solving journey using Python
 | [0962-maximum-width-ramp](https://github.com/Shageesh/LeetCode-DSA./tree/master/0962-maximum-width-ramp) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shageesh/LeetCode-DSA./tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1124-longest-well-performing-interval](https://github.com/Shageesh/LeetCode-DSA./tree/master/1124-longest-well-performing-interval) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Shageesh/LeetCode-DSA./tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shageesh/LeetCode-DSA./tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -168,6 +171,7 @@ My daily LeetCode problem-solving journey using Python
 | [0739-daily-temperatures](https://github.com/Shageesh/LeetCode-DSA./tree/master/0739-daily-temperatures) |
 | [0962-maximum-width-ramp](https://github.com/Shageesh/LeetCode-DSA./tree/master/0962-maximum-width-ramp) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
+| [1124-longest-well-performing-interval](https://github.com/Shageesh/LeetCode-DSA./tree/master/1124-longest-well-performing-interval) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shageesh/LeetCode-DSA./tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Shageesh/LeetCode-DSA./tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Math
@@ -188,4 +192,8 @@ My daily LeetCode problem-solving journey using Python
 |  |
 | ------- |
 | [0856-score-of-parentheses](https://github.com/Shageesh/LeetCode-DSA./tree/master/0856-score-of-parentheses) |
+## Hash Table
+|  |
+| ------- |
+| [1124-longest-well-performing-interval](https://github.com/Shageesh/LeetCode-DSA./tree/master/1124-longest-well-performing-interval) |
 <!---LeetCode Topics End-->
