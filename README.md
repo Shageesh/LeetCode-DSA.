@@ -59,6 +59,7 @@ My daily LeetCode problem-solving journey using Python
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shageesh/LeetCode-DSA./tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Shageesh/LeetCode-DSA./tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Shageesh/LeetCode-DSA./tree/master/1552-magnetic-force-between-two-balls) |
+| [1856-maximum-subarray-min-product](https://github.com/Shageesh/LeetCode-DSA./tree/master/1856-maximum-subarray-min-product) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Shageesh/LeetCode-DSA./tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Shageesh/LeetCode-DSA./tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Shageesh/LeetCode-DSA./tree/master/2187-minimum-time-to-complete-trips) |
@@ -84,6 +85,7 @@ My daily LeetCode problem-solving journey using Python
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/Shageesh/LeetCode-DSA./tree/master/0410-split-array-largest-sum) |
 | [1124-longest-well-performing-interval](https://github.com/Shageesh/LeetCode-DSA./tree/master/1124-longest-well-performing-interval) |
+| [1856-maximum-subarray-min-product](https://github.com/Shageesh/LeetCode-DSA./tree/master/1856-maximum-subarray-min-product) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Shageesh/LeetCode-DSA./tree/master/2024-maximize-the-confusion-of-an-exam) |
 ## Sorting
 |  |
@@ -150,6 +152,7 @@ My daily LeetCode problem-solving journey using Python
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Shageesh/LeetCode-DSA./tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shageesh/LeetCode-DSA./tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1544-make-the-string-great](https://github.com/Shageesh/LeetCode-DSA./tree/master/1544-make-the-string-great) |
+| [1856-maximum-subarray-min-product](https://github.com/Shageesh/LeetCode-DSA./tree/master/1856-maximum-subarray-min-product) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Shageesh/LeetCode-DSA./tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Shageesh/LeetCode-DSA./tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Design
@@ -175,6 +178,7 @@ My daily LeetCode problem-solving journey using Python
 | [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
 | [1124-longest-well-performing-interval](https://github.com/Shageesh/LeetCode-DSA./tree/master/1124-longest-well-performing-interval) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shageesh/LeetCode-DSA./tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1856-maximum-subarray-min-product](https://github.com/Shageesh/LeetCode-DSA./tree/master/1856-maximum-subarray-min-product) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Shageesh/LeetCode-DSA./tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Math
 |  |
@@ -199,4 +203,8 @@ My daily LeetCode problem-solving journey using Python
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0219-contains-duplicate-ii) |
 | [1124-longest-well-performing-interval](https://github.com/Shageesh/LeetCode-DSA./tree/master/1124-longest-well-performing-interval) |
+## Cartesian Tree
+|  |
+| ------- |
+| [1856-maximum-subarray-min-product](https://github.com/Shageesh/LeetCode-DSA./tree/master/1856-maximum-subarray-min-product) |
 <!---LeetCode Topics End-->
