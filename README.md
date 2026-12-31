@@ -186,12 +186,14 @@ My daily LeetCode problem-solving journey using Python
 | ------- |
 | [0224-basic-calculator](https://github.com/Shageesh/LeetCode-DSA./tree/master/0224-basic-calculator) |
 | [0556-next-greater-element-iii](https://github.com/Shageesh/LeetCode-DSA./tree/master/0556-next-greater-element-iii) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Shageesh/LeetCode-DSA./tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Linked List
 |  |
 | ------- |
 | [0237-delete-node-in-a-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/0237-delete-node-in-a-linked-list) |
 | [0707-design-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/0707-design-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Shageesh/LeetCode-DSA./tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Recursion
 |  |
 | ------- |
