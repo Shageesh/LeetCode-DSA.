@@ -190,6 +190,7 @@ My daily LeetCode problem-solving journey using Python
 ## Linked List
 |  |
 | ------- |
+| [0203-remove-linked-list-elements](https://github.com/Shageesh/LeetCode-DSA./tree/master/0203-remove-linked-list-elements) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/0237-delete-node-in-a-linked-list) |
 | [0707-design-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/0707-design-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
@@ -197,6 +198,7 @@ My daily LeetCode problem-solving journey using Python
 ## Recursion
 |  |
 | ------- |
+| [0203-remove-linked-list-elements](https://github.com/Shageesh/LeetCode-DSA./tree/master/0203-remove-linked-list-elements) |
 | [0224-basic-calculator](https://github.com/Shageesh/LeetCode-DSA./tree/master/0224-basic-calculator) |
 | [0394-decode-string](https://github.com/Shageesh/LeetCode-DSA./tree/master/0394-decode-string) |
 ## Bracket Sequences
