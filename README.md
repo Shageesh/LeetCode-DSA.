@@ -159,6 +159,7 @@ My daily LeetCode problem-solving journey using Python
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Shageesh/LeetCode-DSA./tree/master/0155-min-stack) |
+| [0707-design-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/0707-design-linked-list) |
 ## Simulation
 |  |
 | ------- |
@@ -188,6 +189,7 @@ My daily LeetCode problem-solving journey using Python
 ## Linked List
 |  |
 | ------- |
+| [0707-design-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/0707-design-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Shageesh/LeetCode-DSA./tree/master/1019-next-greater-node-in-linked-list) |
 ## Recursion
 |  |
